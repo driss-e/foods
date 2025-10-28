@@ -1,0 +1,5 @@
+{
+  "name": "Recipe Haven",
+  "description": "A beautiful web application where users can discover, share, and rate recipes. It features a step-by-step cooking guide, a comment section, and an AI-powered recipe generator to suggest meals based on available ingredients.",
+  "requestFramePermissions": []
+}
